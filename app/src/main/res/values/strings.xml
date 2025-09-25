@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Jetpack Boilerplate</string>
+
+    <!-- Create Contact Screen -->
+    <string name="new_contact">Nuevo Contacto</string>
+    <string name="cancel">Cancelar</string>
+    <string name="contact_photo_desc">Foto de contacto</string>
+    <string name="first_name">Nombre</string>
+    <string name="last_name">Apellido</string>
+    <string name="phone">Teléfono</string>
+    <string name="save">Guardar</string>
+    <string name="refresh_image">Recargar imagen</string>
+    <string name="phone_invalid_us_do">Ingrese un número válido de EE. UU. o República Dominicana (10 dígitos o 11 iniciando con 1)</string>
+
+    <!-- List Screen -->
+    <string name="contacts_title">Contactos</string>
+    <string name="action_new">Nuevo</string>
+    <string name="action_delete_selected">Borrar seleccionados</string>
+    <string name="action_delete">Borrar</string>
+    <string name="search">Buscar</string>
+
+    <!-- Formats -->
+    <string name="full_name_format">%1$s %2$s</string>
+</resources>
